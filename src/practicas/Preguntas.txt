@@ -1,0 +1,19 @@
+• ¿Qué pasa si lees una let antes de declararla?
+   
+R: Obtienes un error de tipo ReferenceError. Esto ocurre debido a un concepto llamado la Zona Muerta Temporal (Temporal Dead Zone o TDZ).
+    
+• ¿Puedes cambiar el contenido de un objeto guardado en una const?
+
+R: Sí, puedes. La palabra clave const significa que la referencia a la variable no puede ser cambiada, no que el contenido de esa referencia sea inmutable.
+
+• ¿Por qué var imprime 3,3,3 en el ejemplo del for?
+
+R: Esto sucede porque var no tiene alcance de bloque ({}), sino de función. Cuando usas var en un for loop con un setTimeout, todas las funciones setTimeout comparten la misma y única variable i.
+
+• ¿Qué ventaja da as const en TypeScript?
+
+R: La ventaja principal de as const es que le indica a TypeScript que infiera el tipo más específico posible para un objeto o array, tratándolo como un valor de solo lectura (readonly).
+
+• ¿En qué casos elegirías let sobre const?
+
+R:Elegiria let únicamente cuando sabes que necesitarás reasignar el valor de la variable más adelante en tu código.
